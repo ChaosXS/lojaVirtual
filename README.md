@@ -1,5 +1,12 @@
 # E-Bags — catálogo de bolsas e mochilas
 
+![HTML5](https://img.shields.io/badge/HTML5-7C3AED?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-7C3AED?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-7C3AED?style=for-the-badge&logo=javascript&logoColor=white)
+
+[![Abrir demonstração](https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-4C1D95?style=for-the-badge&logo=vercel&logoColor=white)](https://loja-virtual-puce.vercel.app)
+
+*Endereço cadastrado no repositório; disponibilidade não verificada.*
+
+
 Protótipo de interface para uma loja virtual de acessórios, com identidade visual em tons suaves, apresentação da marca e vitrine de produtos.
 
 ## Recursos
